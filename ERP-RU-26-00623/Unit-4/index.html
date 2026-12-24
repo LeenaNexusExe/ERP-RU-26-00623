@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Modern Calculator</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript File -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="main-container">
+
+        <div class="calculator-card">
+
+            <!-- Header -->
+            <header class="calculator-header">
+
+                <div class="logo">
+                    <span>✦</span>
+                </div>
+
+                <h1>Smart Calculator</h1>
+
+                <p>Simple calculations, smarter experience.</p>
+
+            </header>
+
+
+            <!-- Input Section -->
+            <section class="input-section">
+
+                <div class="input-group">
+
+                    <label for="num1">FIRST NUMBER</label>
+
+                    <input
+                        type="number"
+                        id="num1"
+                        placeholder="Enter first number"
+                        step="any"
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="num2">SECOND NUMBER</label>
+
+                    <input
+                        type="number"
+                        id="num2"
+                        placeholder="Enter second number"
+                        step="any"
+                    >
+
+                </div>
+
+            </section>
+
+
+            <!-- Operations -->
+            <section class="operation-section">
+
+                <h2>Select Operation</h2>
+
+                <div class="operation-buttons">
+
+                    <button id="add" class="operation-btn addition">
+                        <span>+</span>
+                        <small>Addition</small>
+                    </button>
+
+                    <button id="subtract" class="operation-btn subtraction">
+                        <span>−</span>
+                        <small>Subtraction</small>
+                    </button>
+
+                    <button id="multiply" class="operation-btn multiplication">
+                        <span>×</span>
+                        <small>Multiply</small>
+                    </button>
+
+                    <button id="divide" class="operation-btn division">
+                        <span>÷</span>
+                        <small>Division</small>
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- Result Section -->
+            <section class="result-section">
+
+                <div class="result-heading">
+                    <span class="result-icon">=</span>
+                    <h2>Calculation Result</h2>
+                </div>
+
+                <div class="result-display">
+
+                    <p id="result" aria-live="polite">
+                        Your result will appear here
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- Clear Button -->
+            <button id="clear" class="clear-btn">
+
+                <span>↻</span>
+                Reset Calculator
+
+            </button>
+
+
+            <!-- Footer -->
+            <footer class="calculator-footer">
+
+                <p>Designed with HTML, CSS & JavaScript</p>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>
+

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Information Card</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .card {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      width: 100%;
+      max-width: 620px;
+      margin: 20px;
+      padding: 32px;
+      background: #fff;
+      border: 3px solid #3b82f6;
+      border-radius: 18px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 24px 45px rgba(0, 0, 0, 0.45);
+    }
+
+    img {
+      width: 160px;
+      height: 160px;
+      flex-shrink: 0;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid #bfdbfe;
+    }
+
+    .info { flex: 1; }
+    h1 { color: #1e3a8a; font-size: 28px; }
+    .roll { color: #64748b; margin: 4px 0 14px; }
+
+    button {
+      padding: 9px 18px;
+      font: inherit;
+      color: #fff;
+      background: #2563eb;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    ul { list-style: none; margin-top: 14px; }
+    li { padding: 8px 0; border-bottom: 1px solid #e2e8f0; }
+    .hidden { display: none; }
+
+    @media (max-width: 560px) {
+      .card { flex-direction: column; text-align: center; padding: 24px; margin: 0; }
+      .info { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="me.jpeg" alt="Student photograph">
+         
+    <div class="info">
+      <h1>Leena Soni</h1>
+      <p class="roll">ERP-RU-26-00623</p>
+      <button type="button" id="toggle">Hide Details</button>
+      <ul id="details">
+        <li><strong>Course:</strong> B.Tech Computer Science</li>
+        <li><strong>Year:</strong> First Year</li>
+        <li><strong>Semester:</strong> 1</li>
+        <li><strong>Subject:</strong> Web Development</li>
+      </ul>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

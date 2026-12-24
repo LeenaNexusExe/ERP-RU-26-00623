@@ -1,0 +1,668 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio Website</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #0b1020;
+            color: white;
+            line-height: 1.7;
+        }
+
+        .container {
+            width: 88%;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* NAVBAR */
+
+        header {
+            background: #151d32;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #29344c;
+        }
+
+        nav {
+            min-height: 75px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: 800;
+        }
+
+        .logo span {
+            color: #22d3ee;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #b7c1d5;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #22d3ee;
+        }
+
+        .menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 620px;
+            display: flex;
+            align-items: center;
+            background: radial-gradient(circle at 80% 40%, #6633aa44, transparent 40%);
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 40px;
+            align-items: center;
+            padding: 80px 0;
+        }
+
+        .subtitle {
+            color: #22d3ee;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 3px;
+        }
+
+        .hero h1 {
+            font-size: clamp(35px, 5vw, 58px);
+            line-height: 1.3;
+            margin: 15px 0;
+        }
+
+        .hero h1 span {
+            color: #a78bfa;
+        }
+
+        .hero h2 {
+            color: #22d3ee;
+            font-size: 22px;
+        }
+
+        .hero p {
+            color: #a1aabd;
+            margin: 20px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            border-radius: 8px;
+            margin: 5px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .primary-btn {
+            background: linear-gradient(135deg, #8b5cf6, #6d43df);
+            color: white;
+        }
+
+        .primary-btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px #8b5cf655;
+        }
+
+        .secondary-btn {
+            border: 1px solid #8b5cf6;
+        }
+
+        .secondary-btn:hover {
+            background: #8b5cf6;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 25px;
+            margin-top: 25px;
+            color: #22d3ee;
+        }
+
+        /* PROFILE */
+
+        .profile-image {
+            width: 290px;
+            height: 290px;
+            border-radius: 50%;
+            padding: 8px;
+            margin: auto;
+            background: linear-gradient(135deg, #8b5cf6, #22d3ee);
+            box-shadow: 0 0 50px #8b5cf644;
+        }
+
+        .profile-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #0b1020;
+        }
+
+        /* COMMON SECTION */
+
+        .section {
+            padding: 85px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-heading h2 {
+            font-size: 36px;
+            margin-top: 10px;
+        }
+
+        .section-heading h2 span {
+            color: #a78bfa;
+        }
+
+        .section-heading p {
+            color: #a1aabd;
+        }
+
+        /* ABOUT */
+
+        .about-section {
+            background: #10172a;
+        }
+
+        .about-card {
+            background: #151d32;
+            border: 1px solid #29344c;
+            border-radius: 16px;
+            padding: 35px;
+            transition: 0.3s;
+        }
+
+        .about-card:hover {
+            border-color: #8b5cf6;
+            transform: translateY(-5px);
+        }
+
+        .about-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .about-card p {
+            color: #a1aabd;
+        }
+
+        .about-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .about-details strong {
+            color: #22d3ee;
+        }
+
+        /* EDUCATION */
+
+        .education-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .education-card {
+            background: #151d32;
+            padding: 28px;
+            border-radius: 15px;
+            border: 1px solid #29344c;
+            transition: 0.3s;
+        }
+
+        .education-card:hover {
+            transform: translateY(-7px);
+            border-color: #8b5cf6;
+        }
+
+        .education-card h3 {
+            margin: 12px 0;
+            font-size: 19px;
+        }
+
+        .education-card p {
+            color: #a1aabd;
+            font-size: 14px;
+        }
+
+        .education-year {
+            display: inline-block;
+            background: #22d3ee18;
+            color: #22d3ee;
+            border-radius: 20px;
+            padding: 5px 12px;
+            margin-top: 15px;
+            font-size: 12px;
+        }
+
+        /* SKILLS */
+
+        .skills-section {
+            background: #10172a;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+        }
+
+        .skill-card {
+            background: #151d32;
+            padding: 22px;
+            border-radius: 12px;
+            border: 1px solid #29344c;
+        }
+
+        .skill-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+        }
+
+        .skill-info span:last-child {
+            color: #22d3ee;
+        }
+
+        .progress-bar {
+            background: #29344c;
+            height: 9px;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .progress {
+            height: 100%;
+            background: linear-gradient(90deg, #8b5cf6, #22d3ee);
+            border-radius: 20px;
+        }
+
+        /* CONTACT */
+
+        .contact-card {
+            max-width: 650px;
+            margin: auto;
+            padding: 35px;
+            background: #151d32;
+            border-radius: 16px;
+            border: 1px solid #29344c;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            padding: 18px 0;
+            border-bottom: 1px solid #29344c;
+        }
+
+        .contact-item h3 {
+            color: #22d3ee;
+            font-size: 16px;
+        }
+
+        .contact-item p,
+        .contact-item a {
+            color: #a1aabd;
+            overflow-wrap: anywhere;
+        }
+
+        /* FOOTER */
+
+        footer {
+            border-top: 1px solid #29344c;
+            padding: 25px 0;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+            color: #a1aabd;
+        }
+
+        .footer-content a {
+            color: #22d3ee;
+        }
+
+        /* LOADING AND ERROR */
+
+        .message {
+            text-align: center;
+            padding: 20px;
+            color: #22d3ee;
+        }
+
+        .error {
+            color: #ff7777;
+            background: #401c2a;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 20px auto;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media(max-width: 768px) {
+
+            .menu-btn {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 75px;
+                left: 0;
+                width: 100%;
+                background: #151d32;
+                flex-direction: column;
+                padding: 25px;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .social-links {
+                justify-content: center;
+            }
+
+            .education-grid,
+            .skills-grid,
+            .about-details {
+                grid-template-columns: 1fr;
+            }
+
+            .profile-image {
+                width: 230px;
+                height: 230px;
+            }
+
+            .footer-content {
+                justify-content: center;
+                text-align: center;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header>
+        <nav class="container">
+
+            <a href="#home" class="logo">Portfolio<span>.</span></a>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME -->
+
+    <section class="hero" id="home">
+
+        <div class="container hero-content">
+
+            <div>
+
+                <div class="subtitle">WELCOME TO MY PORTFOLIO</div>
+
+                <h1>Hello, I'm <br>
+                    <span id="studentName">Loading...</span>
+                </h1>
+
+                <h2 id="studentRole">Student & Developer</h2>
+
+                <p id="studentIntro">
+                    Loading student information...
+                </p>
+
+                <a href="#contact" class="btn primary-btn">Contact Me →</a>
+
+                <a href="#about" class="btn secondary-btn">Explore More</a>
+
+                <div class="social-links">
+                    <a id="githubLink" href="#" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <a id="linkedinLink" href="#" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                </div>
+
+            </div>
+
+            <div class="profile-image">
+                <img id="profileImage"
+                     src="./me.jpeg"
+                     alt="Profile Picture"
+                     onerror="this.onerror=null; this.src='https://placehold.co/400x400/24243e/ffffff?text=Profile+Image';">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section class="section about-section" id="about">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="subtitle">GET TO KNOW ME</p>
+                <h2>About <span>Me</span></h2>
+            </div>
+
+            <div class="about-card">
+
+                <h3>👋 Who Am I?</h3>
+
+                <p id="aboutText">Loading about information...</p>
+
+                <div class="about-details">
+
+                    <p><strong>Name:</strong> <span id="aboutName"></span></p>
+
+                    <p><strong>Course:</strong> <span id="course"></span></p>
+
+                    <p><strong>College:</strong> <span id="college"></span></p>
+
+                    <p><strong>Location:</strong> <span id="location"></span></p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- EDUCATION -->
+
+    <section class="section" id="education">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="subtitle">MY ACADEMIC JOURNEY</p>
+                <h2>My <span>Education</span></h2>
+            </div>
+
+            <div class="education-grid" id="educationList">
+                <p class="message">Loading education...</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+
+    <section class="section skills-section" id="skills">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="subtitle">WHAT I CAN DO</p>
+                <h2>My <span>Skills</span></h2>
+            </div>
+
+            <div class="skills-grid" id="skillsList">
+                <p class="message">Loading skills...</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="section" id="contact">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="subtitle">LET'S CONNECT</p>
+                <h2>Contact <span>Me</span></h2>
+                <p>Feel free to contact me anytime.</p>
+            </div>
+
+            <div class="contact-card">
+
+                <div class="contact-item">
+                    <span>📧</span>
+                    <div>
+                        <h3>Email</h3>
+                        <a id="email" href="#">Loading...</a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>📞</span>
+                    <div>
+                        <h3>Phone</h3>
+                        <p id="phone">Loading...</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>📍</span>
+                    <div>
+                        <h3>Location</h3>
+                        <p id="contactLocation">Loading...</p>
+                    </div>
+                </div>
+
+                <a id="emailButton" href="#" class="btn primary-btn">
+                    Send Me an Email →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container footer-content">
+
+            <p>© <span id="year"></span>
+                <span id="footerName">My Portfolio</span>.
+                All Rights Reserved.
+            </p>
+
+            <a href="#home">Back to Top ↑</a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT FILE -->
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>
+
+

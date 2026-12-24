@@ -1,0 +1,66 @@
+
+{
+    "name": "Leena Soni",
+
+    "role": "Student & Future Web Developer",
+
+    "intro": "Hello! Welcome to my personal portfolio. I am passionate about technology, programming and creating beautiful websites.",
+
+    "about": "I am a hardworking and enthusiastic student who loves learning new technologies and developing creative solutions. I have an interest in web development, programming and problem solving. My goal is to become a successful software developer.",
+
+    "course": "B.Tech Computer Science",
+
+    "college": "Rungta International Skills University",
+
+    "location": "Bhilai, Chhattisgarh, India",
+
+    "image": "https://placehold.co/400x400/24243e/ffffff?text=My+Photo",
+
+    "phone": "+91 9876543210",
+
+    "email": "leenasoni@gmail.com",
+
+    "github": "https://github.com/",
+
+    "linkedin": "https://linkedin.com/",
+
+    "education": [
+        {
+            "degree": "Bachelor of Technology",
+            "institution": "Rungta international skills University",
+            "year": "2026 - Present"
+        },
+        {
+            "degree": "Higher Secondary Education",
+            "institution": "St.joseph's sr sec school, Raipur(C.G.)",
+            "year": "2023 - 2025"
+        },
+        {
+            "degree": "Secondary Education",
+            "institution": "St.joseph's sr sec school, Raipur(C.G.)",
+            "year": "2013 - 2022"
+        }
+    ],
+
+    "skills": [
+        {
+            "name": "HTML"
+        },
+        {
+            "name": "CSS"
+        },
+        {
+            "name": "JavaScript"
+        },
+        {
+            "name": "Python"
+        },
+        {
+            "name": "C Programming"
+        },
+        {
+            "name": "Communication Skills"
+        }
+    ]
+}
+
