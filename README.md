@@ -85,7 +85,7 @@ Web-Development/
 1. Clone this repository:
 
    ```bash
-   git clone REPOSITORY_URL
+   git clone https://github.com/LeenaNexusExe/ERP-RU-26-00623
    ```
 
 2. Open the project folder in VS Code.
