@@ -104,6 +104,6 @@ Web-Development/
 
 ## 👩‍💻 Author
 
-**Your Name**  
+**LeenaNexusExe**  
 B.Tech – Computer Science and Engineering (AI & ML)  
 Rungta International Skills University, Bhilai(C.G)
